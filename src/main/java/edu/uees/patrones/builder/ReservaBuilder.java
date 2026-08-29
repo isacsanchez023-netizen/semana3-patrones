@@ -67,7 +67,12 @@ public class ReservaBuilder {
         this.duracionMinutos = duracionMinutos;
         return this;
     }
-
+    // Constructor que exige los campos obligatorios desde el inicio
+    public ReservaBuilder(String estudiante, String docente, LocalDateTime fechaHora) {
+        this.estudiante = estudiante;
+        this.docente = docente;
+        this.fechaHora = fechaHora;
+    }
     // Método final que valida y construye el objeto real[cite: 3, 4]
     public Reserva build() {
         validar();
