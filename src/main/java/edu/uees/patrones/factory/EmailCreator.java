@@ -1,4 +1,8 @@
 package edu.uees.patrones.factory;
 
-public class EmailCreator {
+public class EmailCreator extends NotificadorCreator {
+    @Override
+    protected Notificador crearNotificador() {
+        return new NotificadorEmail();
+    }
 }
